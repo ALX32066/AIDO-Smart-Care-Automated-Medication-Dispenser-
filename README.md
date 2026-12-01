@@ -1,6 +1,6 @@
-<!-- Animated Waving Header Banner -->
+<!-- Main Header Banner (Loaded locally from docs/media/) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00B894&height=220&section=header&text=AIDO&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Smart%20Care%20%26%20Automated%20Medication%20Dispenser&descAlignY=62&descSize=20" width="100%"/>
+  <img src="docs/media/aido_banner.jpg" alt="AIDO Smart Care & Automated Medication Dispenser" width="100%"/>
 </p>
 
 <!-- Live Typing Animation -->
@@ -12,7 +12,7 @@
 
 <!-- Quick Action Badges -->
 <p align="center">
-  <a href="[YOUR_VERCEL_URL]">
+  <a href="https://aido-smartcare-sl.vercel.app/">
     <img src="https://img.shields.io/badge/🌐_Live_Website-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/ALX32066/AIDO-APP">
@@ -45,10 +45,10 @@
 
 <p align="center">
   <a href="https://youtu.be/2wjM15UCLe0" target="_blank">
-    <img src="https://img.youtube.com/vi/2wjM15UCLe0/maxresdefault.jpg" alt="Watch AIDO Intro Video on YouTube" width="85%" />
+    <img src="https://img.youtube.com/vi/2wjM15UCLe0/hqdefault.jpg" alt="Watch AIDO Intro Video on YouTube" width="80%" />
   </a>
   <br/>
-  <sub><b>▶️ Click the banner above to watch the full AIDO introduction video on YouTube:</b> <a href="https://youtu.be/2wjM15UCLe0">https://youtu.be/2wjM15UCLe0</a></sub>
+  <sub><b>▶️ Click the thumbnail above to watch the full AIDO introduction video on YouTube:</b> <a href="https://youtu.be/2wjM15UCLe0">https://youtu.be/2wjM15UCLe0</a></sub>
 </p>
 
 ---
@@ -173,7 +173,8 @@ To prevent motor PWM jitter and guarantee responsive sensor tracking alongside u
 * **Display, Audio & Temperature:** DS3231 RTC + NTP timekeeping, OLED clock/alerts, DFPlayer Mini voice prompts, and DHT22 thermal monitoring.
 * **Tray System:** Stepper-driven sliding medication tray, ultrasonic/IR user detection, and dual-IR collection verification.
 
-<!-- Animated Waving Footer -->
+---
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00B894&height=110&section=footer" width="100%"/>
+  <sub>Built with ❤️ for Smart Elder Care • <b>AIDO Project</b></sub>
 </p>
