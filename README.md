@@ -18,7 +18,7 @@
   <a href="https://github.com/ALX32066/AIDO-APP">
     <img src="https://img.shields.io/badge/💻_App_Source_Code-GitHub-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   </a>
-  <a href="https://github.com/ALX32066/AIDO-APP/releases">
+  <a href="https://github.com/ALX32066/AIDO-Smart-Care-Automated-Medication-Dispenser-/releases/tag/AIDO">
     <img src="https://img.shields.io/badge/📱_Download_APK-Releases-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   </a>
   <a href="https://youtu.be/2wjM15UCLe0">
